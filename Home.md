@@ -9,6 +9,7 @@ Welcome to the rust-number-theory wiki!
   - [ ] round 2
   - [ ] Dedekind
 - [ ] prime ideal factorization of rational primes
+- [ ] LLL algorithm
 
 ## TODOs (low priority)
 - smarter BigInt (with small integers optimized)
