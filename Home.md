@@ -4,7 +4,7 @@ Welcome to the rust-number-theory wiki!
 - [ ] Miller-Rabin
 - [ ] Lenstra ECM
 - [ ] discriminant of algebraic fields
-- [ ] change of generator
+- [ ] minimal polynomial of algebraic numbers represented in terms of other algebraic numbers
 - [ ] integral basis
   - [ ] round 2
   - [ ] Dedekind
