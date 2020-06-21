@@ -4,7 +4,7 @@ Welcome to the rust-number-theory wiki!
 - [ ] Miller-Rabin
 - [ ] Lenstra ECM
 - [ ] free Z-module theory
-  - [ ] HNF
+  - [x] HNF
   - [ ] union
 - [ ] discriminant of algebraic fields
 - [ ] minimal polynomial of algebraic numbers represented in terms of other algebraic numbers
