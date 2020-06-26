@@ -1,8 +1,8 @@
 Welcome to the rust-number-theory wiki!
 
 ## TODOs
-- [ ] Miller-Rabin
-- [ ] Lenstra ECM
+- [x] Miller-Rabin
+- [x] Lenstra ECM
 - [x] free Z-module theory
   - [x] HNF
   - [x] union
