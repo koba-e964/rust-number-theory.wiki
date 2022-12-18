@@ -1,28 +1,35 @@
-Welcome to the rust-number-theory wiki!
-
 ## TODOs
 - [x] Miller-Rabin
-- [x] Lenstra ECM
-- [x] free Z-module theory
-  - [x] HNF
-  - [x] union
-- [x] discriminant of orders
-- [x] kernel (HNF)
-- [ ] minimal polynomial of algebraic numbers represented in terms of other algebraic numbers
-- [ ] integral basis
-  - [x] round 2
-  - [ ] Dedekind
-- [x] polynomial factorization mod p
-- [ ] polynomial factorization over Z
-- [ ] prime ideal factorization of rational primes
-- [ ] fundamental units
-- [x] LLL algorithm
-- [ ] relative discriminant
-- [ ] field isomorphism problem
-
-- [ ] class numbers of algebraic fields
-
+- Chap. 1 in [Cohen]
+  - [ ] Kronecker-Jacobi symbols
+- Chap. 2 in [Cohen]
+  - [x] kernel (HNF)
+  - [x] LLL algorithm
+  - free Z-module theory
+    - [x] HNF
+    - [x] union
+- Chap. 3 in [Cohen]
+  - [x] polynomial factorization mod p
+  - [ ] polynomial factorization over Z
+- Chap. 4 in [Cohen]
+  - [x] discriminant of orders
+  - [ ] prime ideal factorization of rational primes
+  - integral basis
+    - [x] round 2
+    - [ ] Dedekind
+  - [ ] field isomorphism problem
+  - [ ] minimal polynomial of algebraic numbers represented in terms of other algebraic numbers (here?)
+- Chap. 5 in [Cohen]
+  - [ ] class numbers of quadratic fields
+- Chap. 6 in [Cohen]
+  - [ ] computations of Galois groups
+  - [ ] fundamental units
+  - [ ] class numbers of algebraic fields
+- Chap. 10 in [Cohen]
+  - [x] Lenstra ECM
+  - [ ] GNFS
 - [ ] index calculus algorithm (DLP)
 
 ## TODOs (low priority)
-- smarter BigInt (with small integers optimized)
+- [ ] smarter BigInt (with small integers optimized)
+- [ ] relative discriminant
