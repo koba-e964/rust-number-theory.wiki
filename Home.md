@@ -17,6 +17,7 @@ Welcome to the rust-number-theory wiki!
 - [ ] fundamental units
 - [x] LLL algorithm
 - [ ] relative discriminant
+- [ ] index calculus algorithm (DLP)
 
 ## TODOs (low priority)
 - smarter BigInt (with small integers optimized)
