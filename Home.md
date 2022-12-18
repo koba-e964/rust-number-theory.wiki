@@ -12,7 +12,7 @@ Welcome to the rust-number-theory wiki!
 - [ ] integral basis
   - [x] round 2
   - [ ] Dedekind
-- [ ] polynomial factorization mod p
+- [x] polynomial factorization mod p
 - [ ] prime ideal factorization of rational primes
 - [ ] fundamental units
 - [x] LLL algorithm
