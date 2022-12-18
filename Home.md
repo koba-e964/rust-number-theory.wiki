@@ -13,10 +13,12 @@ Welcome to the rust-number-theory wiki!
   - [x] round 2
   - [ ] Dedekind
 - [x] polynomial factorization mod p
+- [ ] polynomial factorization over Z
 - [ ] prime ideal factorization of rational primes
 - [ ] fundamental units
 - [x] LLL algorithm
 - [ ] relative discriminant
+- [ ] class numbers of algebraic fields
 - [ ] index calculus algorithm (DLP)
 
 ## TODOs (low priority)
