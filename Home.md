@@ -1,7 +1,7 @@
 ## TODOs
 - [x] Miller-Rabin
 - Chap. 1 in [Cohen]
-  - [ ] Kronecker-Jacobi symbols
+  - [x] Kronecker-Jacobi symbols
 - Chap. 2 in [Cohen]
   - [x] kernel (HNF)
   - [x] LLL algorithm
