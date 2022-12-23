@@ -27,7 +27,11 @@
   - [ ] class numbers of algebraic fields
 - Chap. 10 in [Cohen]
   - [x] Lenstra ECM
-  - [ ] GNFS
+  - [ ] Handle many curves in parallel
+  - GNFS
+    - [ ] sieving
+    - [ ] Lanczos algorithm mod 2
+    - [ ] sqrt of algebraic integers
 - [ ] index calculus algorithm (DLP)
 
 ## TODOs (low priority)
