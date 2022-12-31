@@ -9,6 +9,8 @@
     - [x] HNF
     - [x] union
 - Chap. 3 in [Cohen]
+  - [ ] GCD of polynomials
+  - [x] resultant
   - [x] polynomial factorization mod p
   - [ ] polynomial factorization over Z
 - Chap. 4 in [Cohen]
