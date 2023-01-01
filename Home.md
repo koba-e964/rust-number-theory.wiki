@@ -9,10 +9,10 @@
     - [x] HNF
     - [x] union
 - Chap. 3 in [Cohen]
-  - [ ] GCD of polynomials
+  - [x] GCD of polynomials
   - [x] resultant
   - [x] polynomial factorization mod p
-  - [ ] polynomial factorization over Z
+  - [x] polynomial factorization over Z
 - Chap. 4 in [Cohen]
   - [x] discriminant of orders
   - [ ] prime ideal factorization of rational primes
