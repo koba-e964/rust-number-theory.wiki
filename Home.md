@@ -16,7 +16,7 @@
 - Chap. 4 in [Cohen]
   - [x] discriminant of orders
   - prime ideal factorization of rational primes
-    - [ ] A Simple Algorithm (4.8.2)
+    - [x] A Simple Algorithm (4.8.2)
   - integral basis
     - [x] round 2
     - [ ] Dedekind
