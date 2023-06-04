@@ -15,7 +15,8 @@
   - [x] polynomial factorization over Z
 - Chap. 4 in [Cohen]
   - [x] discriminant of orders
-  - [ ] prime ideal factorization of rational primes
+  - prime ideal factorization of rational primes
+    - [ ] A Simple Algorithm (4.8.2)
   - integral basis
     - [x] round 2
     - [ ] Dedekind
@@ -25,6 +26,8 @@
   - [ ] class numbers of quadratic fields
 - Chap. 6 in [Cohen]
   - [ ] computations of Galois groups
+  - prime ideal factorization of rational primes
+    - [ ] Buchmann-Lenstra
   - [ ] fundamental units
   - [ ] class numbers of algebraic fields
 - Chap. 10 in [Cohen]
