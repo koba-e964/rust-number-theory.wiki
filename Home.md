@@ -32,7 +32,8 @@
   - [ ] class numbers of algebraic fields
 - Chap. 10 in [Cohen]
   - [x] Lenstra ECM
-  - [ ] Handle many curves in parallel
+  - [x] Handle many curves in parallel
+  - [ ] SIQS (Quadratic Sieving)
   - GNFS
     - [ ] sieving
     - [ ] Lanczos algorithm mod 2
