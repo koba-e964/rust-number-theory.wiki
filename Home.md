@@ -43,3 +43,5 @@
 ## TODOs (low priority)
 - [ ] smarter BigInt (with small integers optimized)
 - [ ] relative discriminant
+- [ ] Add example (Salem polynomials)
+  - <https://chatgpt.com/share/6a712482-a8f0-83e8-b834-2f06e6244849>
